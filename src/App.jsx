@@ -1,5 +1,5 @@
 import './App.css'
-import QrMain from './components/QrMain';
+import QrMain from './components/Qrmain';
 
 
 
